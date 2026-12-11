@@ -13,7 +13,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 import com.example.demo.Modal.Student;
 import com.example.demo.Services.StudentService;
-
+//the demo file add this
 @RestController 
 public class StudentController {
     private StudentService studentservice;
